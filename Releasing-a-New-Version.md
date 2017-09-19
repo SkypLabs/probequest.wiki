@@ -4,3 +4,4 @@ Below are the different steps to do before releasing a new version:
 * Update the `VERSION` variable in `setup.py`
 * Update the package's meta-data (description, classifiers, etc) in `setup.py` if needed
 * Update the requirements in `setup.py` and `requirements.txt`
+* Update `README.rst` if needed
