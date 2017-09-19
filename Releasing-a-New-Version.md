@@ -1,5 +1,3 @@
-# Releasing a New Version
-
 Below are the different steps to do before releasing a new version:
 
 * Run all tests and be sure they all pass
