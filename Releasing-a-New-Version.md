@@ -5,3 +5,7 @@ Below are the different steps to do before releasing a new version:
 * Update the package's metadata (description, classifiers, etc) in `setup.py` if needed
 * Update the requirements in `setup.py` and `requirements.txt`
 * Update `README.rst` if needed
+
+After having pushed the new release online:
+
+* Edit the release note on GitHub
